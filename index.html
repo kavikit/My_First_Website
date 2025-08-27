@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Information Portal</title>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>Welcome to Student Information Portal</h1>
+        <nav>
+            <a href="#home">Home</a> | 
+            <a href="#form">Register</a> | 
+            <a href="#table">Student Records</a> | 
+            <a href="#campusmap">Campus Map</a>
+        </nav>
+        <hr>
+    </header>
+
+    <!-- Main Section -->
+    <section id="home">
+        <article>
+            <h2>About This Portal</h2>
+            <p>This portal allows students to register, view records, and explore campus locations interactively.</p>
+        </article>
+    </section>
+
+    <!-- Registration Form Section -->
+    <section id="form">
+        <article>
+            <h2>Student Registration Form</h2>
+            <form>
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" required><br><br>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <label for="dob">Date of Birth:</label>
+                <input type="date" id="dob" name="dob"><br><br>
+
+                <label for="phone">Phone:</label>
+                <input type="tel" id="phone" name="phone"><br><br>
+
+                <label for="color">Favorite Color:</label>
+                <input type="color" id="color" name="color"><br><br>
+
+                <input type="submit" value="Register">
+                <input type="reset" value="Clear">
+            </form>
+        </article>
+    </section>
+    <!-- Student Records Table Section -->
+    <section id="table">
+        <article>
+            <h2>Student Records</h2>
+            <table border="1" cellpadding="8">
+                <caption>Registered Students</caption>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>DOB</th>
+                </tr>
+                <tr>
+                    <td>101</td>
+                    <td>Seema</td>
+                    <td>seema@gmail.com</td>
+                    <td>2008-06-12</td>
+                </tr>
+                <tr>
+                    <td>102</td>
+                    <td>Ranjish</td>
+                    <td>ranjish@gmail.com</td>
+                    <td>2004-03-21</td>
+                </tr>
+            </table>
+        </article>
+    </section>
+
+    <!-- Campus Image Map -->
+    <section id="campusmap">
+        <article>
+            <h2>Interactive Campus Map</h2>
+            <p>Click on different areas to learn more:</p>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Example.svg" 
+                 alt="Campus Map" usemap="#campus" width="400">
+
+            <map name="campus">
+                <area shape="rect" coords="34,44,270,350" href="library.html" alt="Library">
+                <area shape="circle" coords="337,300,44" href="canteen.html" alt="Canteen">
+            </map>
+        </article>
+    </section>
+
+    <!-- Aside Section -->
+    <aside>
+        <h3>Quick Links</h3>
+        <ul>
+            <li><a href="#form">Register Now</a></li>
+            <li><a href="#table">View Records</a></li>
+            <li><a href="#campusmap">Campus Map</a></li>
+        </ul>
+    </aside>
+
+    <!-- Footer Section -->
+    <footer>
+        <hr>
+        <p>&copy; 2025 Student Information Portal | Contact: info@portal.com</p>
+    </footer>
+
+</body>
+</html>
